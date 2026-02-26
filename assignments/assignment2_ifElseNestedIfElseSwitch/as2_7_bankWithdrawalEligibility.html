@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Withdrawal Eligibilty</title>
+</head>
+<body>
+    <h1>Bank Withdrawal Eligibilty</h1>
+    <script>
+        bankBalance = prompt("Enter your bank balance: ")
+        bankBal = Number(bankBalance)
+        withdrawalAmount = prompt("Enter the amount you want to withdraw: ")
+        withdrawalAmt = Number(withdrawalAmount)
+        if(bankBal>=withdrawalAmt){
+            console.log(`You are eligible to withdraw rs${withdrawalAmount}`);
+        }else{
+            console.log(`You are not eligible to withdraw rs${withdrawalAmount}`);
+        }
+    </script>
+</body>
+</html>

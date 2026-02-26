@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arithmetic Operations</title>
+  </head>
+  <body>
+    <h1>
+      Create and solve atleast 10 arithmetic problems in programming language -
+      use indiaBix.com
+    </h1>
+
+    <script>
+      let choice = "rate";
+
+      switch (choice) {
+        //1. converting fraction to percentage
+        case "convertFractionToPercent":
+          let num1 = prompt(
+            "Enter the 1st number of the fraction that you want to convert to percentage:"
+          );
+          let num2 = prompt(
+            "Enter the 2nd number of the fraction that you want to convert to percentage:"
+          );
+          let fraction = num1 / num2;
+          let convertFractionToPercent = fraction * 100;
+          console.log(
+            "Fraction " + num1 + "/" + num2 + " in percent is: ",
+            convertFractionToPercent + "%"
+          );
+          break;
+
+        //2. converting km/hr to m/sec
+        case "kmPerHrToMPerSec":
+          let num3 = prompt(
+            "Enter the speed in km/hr which you want to convert to m/sec:"
+          );
+          let kmPerHrToMPerSec = num3 * (5 / 18);
+          console.log(
+            "Speed " + num3 + " km/hr in m/sec is: " + kmPerHrToMPerSec + " m/sec"
+          );
+          break;
+
+        // 3. converting m/sec to km/hr
+        case "mPerSecToKmPerHr":
+          let num4 = prompt(
+            "Enter the speed in m/sec which you want to convert to km/hr:"
+          );
+          let mPerSecToKmPerHr = num4 * (18 / 5);
+          console.log("Speed " + num4 + " m/sec in km/hr is: " + mPerSecToKmPerHr +" km/hr"
+          );
+          break;
+
+        // 4. simple interest
+        case "simpleInterest":
+          let principal = prompt("Enter the Principle amount: ");
+          let rate = prompt("Enter the rate of interest: ");
+          let time = prompt(
+            "Enter the time (in yrs) for which you want to calculate the simple interest: "
+          );
+          let simpleInterest = (principal * rate * time) / 100;
+          console.log("Simple interest is: " + simpleInterest);
+          break;
+
+        // 5. principal for simple interest
+        case "principal":
+          let si1 = prompt("Enter the simple interest amount: ");
+          let r1 = prompt("Enter the rate of simple interest: ");
+          let t1 = prompt("Enter the time (in yrs): ");
+          let p1 = (100 * si1) / (r1 * t1);
+          console.log(
+            "Principal for simple interest of rs." + si1 +" for " + t1 +" yrs at " + r1 +"% pa.a is: " + p1
+          );
+          break;
+
+        // 6. time for simple interest
+        case "time":
+          let si2 = prompt("Enter the simple interest amount: ");
+          let r2 = prompt("Enter the rate of simple interest: ");
+          let p2 = prompt("Enter the principal amount: ");
+          let t2 = (100 * si2) / (r2 * p2);
+          console.log(
+            "Time for simple interest of rs." + si2 +" at principal amount of rs." + p2 +" at the rate of " + r2 +"% pa.a is: " + t2 +" yrs."
+          );
+          break;
+
+        // 7. rate for simple interest
+        case "rate":
+          let si3 = prompt("Enter the simple interest amount: ");
+          let p3 = prompt("Enter the principal amount: ");
+          let t3 = prompt("Enter the time (in yrs): ");
+          let r3 = (100 * si3) / (p3 * t3);
+          console.log(
+            "The rate for simple interest of rs." + si3 +" at principal amount of rs." + p3 +" for " + t3 +" yrs is: " + r3 +"% p.a."
+          );
+          break;
+
+        // 8. profit in profit and loss
+        case "profit":
+          let sp1 = prompt("Enter the selling price: ");
+          let cp1 = prompt("Enter the cost price: ");
+          let profit1 = sp1 - cp1;
+          console.log("Profit after selling the article is: rs." + gain1);
+          break;
+
+        // 9. loss in profit and loss
+        case "loss":
+          let sp2 = prompt("Enter the selling price: ");
+          let cp2 = prompt("Enter the cost price: ");
+          let loss1 = cp2 - sp2;
+          console.log("Loss after selling the article is: rs." + loss1);
+          break;
+
+        // 10. gain percent
+        case "profitPercent":
+          let profit2 = prompt("Enter the profit earned: ");
+          let cp3 = prompt("Enter the cost price of the article: ");
+          let profitPercent1 = (profit2 * 100) / cp3;
+          console.log("The profit percent is: " + profitPercent1);
+          break;
+
+        //11. loss percent
+        case "lossPercent":
+          let loss2 = prompt("Enter the loss amount: ");
+          let cp4 = prompt("enter the cost price of the article: ");
+          let lossPercent1 = (loss2 * 100) / cp4;
+          console.log("Loss percent is: " + lossPercent1);
+          break;
+
+        // 12. sp when profit
+        case "spWhenProfit":
+          let profitPercent2 = prompt("Enter the profit percent: ");
+          let cp5 = prompt("Enter the cost price of the article: ");
+          let sp3 = ((100 + profitPercent2) / 100) * cp5;
+          console.log(
+            "Selling price when profit of " + profitPercent2 +"% is occured on the cost price of rs." + cp5 +" is: " + sp3
+          );
+          break;
+
+        // 13. sp when loss
+        case "spWhenLoss":
+          let lossPercent2 = prompt("Enter the loss percent: ");
+          let cp6 = prompt("Enter the cost price of the article: ");
+          let sp4 = ((100 - lossPercent2) / 100) * cp6;
+          console.log(
+            "Selling price when loss of " + lossPercent2 +"% is occured on the cost price of rs." + cp6 +" is: " + sp4
+          );
+          break;
+
+        // 14. cp when profit
+        case "cpWhenProfit":
+          let profitPercent3 = prompt("Enter the profit percent: ");
+          let sp5 = prompt("Enter the selling price of the article: ");
+          let cp7 = (100 / (100 + profitPercent3)) * sp5;
+          console.log(
+            "Cost price when profit of " + profitPercent3 +"% is occured on the selling price of rs." + sp5 +" is: " + cp7
+          );
+          break;
+
+        // 15. cp when loss
+        case "cpWhenLoss":
+          let lossPercent3 = prompt("Enter the loss percent: ");
+          let sp6 = prompt("Enter the selling price of the article: ");
+          let cp8 = (100 / (100 - lossPercent3)) * sp6;
+          console.log(
+            "Cost price when loss of " + lossPercent3 +"% is occured on the selling price of rs." + sp6 +" is: " + cp8
+          );
+          break;
+
+        default:
+          console.log("Invalid Choice");
+          break;
+      }
+    </script>
+  </body>
+</html>

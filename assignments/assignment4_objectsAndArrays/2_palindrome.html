@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome</title>
+</head>
+<body>
+    <h1>Palindrome</h1>
+    <script>
+        let str = "madam";
+        let rev = "";
+        for (let i = str.length-1; i >=0; i--) {
+            rev+=str[i];
+        }
+        if(rev === str){
+                console.log(`${str} is palindrome.`);
+            }else{
+                console.log(`${str} is not palindrome.`);
+            }
+    </script>
+</body>
+</html>

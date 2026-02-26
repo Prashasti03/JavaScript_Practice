@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impure Function</title>
+</head>
+<body>
+    <!-- impure function - for same input, the output is not same. Customized for different situations. Used in situations like discount, salary, bill etc. -->
+    <h1>Impure Function</h1>
+    <script>
+        let travellingAllowance = 2000;
+        let incentive = 1000;
+        let bonus = 5000;
+        function calculateSalary(basicSalary) {
+            if (basicSalary>1000){
+                let sal = (basicSalary*30) + incentive + travellingAllowance + bonus;
+            console.log("salary: "+sal);
+            }
+            else{
+                let sal = (basicSalary*30)
+                console.log("Salary: "+sal);
+            }
+        }
+
+        calculateSalary(20000);
+        calculateSalary(1000)
+    </script>
+</body>
+</html>

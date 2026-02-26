@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+</head>
+<body>
+    <h1>Currency Converter</h1>
+    <div class="container">
+        <input type="number" id="amount" placeholder="Enter Amount">
+        <select id="fromCurrency">
+            <option value="USD">USD</option>
+            <option value="INR">INR</option>
+            <option value="EUR">EUR</option>
+        </select>
+
+        <select id="toCurrency">
+            <option value="USD">USD</option>
+            <option value="INR">INR</option>
+            <option value="EUR">EUR</option>
+        </select>
+
+        <button onclick="convertCurrency()">Convert</button>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function convertCurrency(){
+            let amount = document.getElementById('amount').value;
+            console.log(amount);
+            let convertedAmount;
+            
+            let from = document.getElementById('fromCurrency').value;
+            console.log(from);
+            
+            let to = document.getElementById('toCurrency').value;
+            console.log(to);
+
+            if(from === 'USD' && to === 'INR'){
+                convertedAmount = amount * 83;
+            }else if(from === 'INR' && to === 'USD'){
+                convertedAmount = aomunt * 0.012;
+            }else if(from === 'USD' && to === 'EUR'){
+                convertedAmount = amount * 0.92;
+            }else if(from === 'EUR' && to === 'USD'){
+                convertedAmount = amount * 1.08;
+            }else{
+                convertedAmount = amount
+            }
+            document.getElementById('result').innerHTML = amount+' '+ from + ' = ' + convertedAmount.toFixed(2) + ' ' + to;
+        }
+    </script>
+</body>
+</html>

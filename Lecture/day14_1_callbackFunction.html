@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback Function</title>
+</head>
+<body>
+    <h1>Callback Function</h1>
+    <script>
+        // callback function - it is function that is passed as an argument to another function, 
+        //                     and is invoked or called by that function at a certain point of time.
+        //                     The main purpose of a callback function is to allow asynchronous processing or non-blocking behaviour.
+        function calculate(a, b, callback){
+            let result = a+b;
+            callback(result);
+        }
+
+        function printResult(val){
+            console.log(`Result is: ${val}`);
+        }
+
+        calculate(10, 20, printResult)
+
+        // here first look at the function call
+        // 1. 10+20 = 30 is stored in result variable.
+        // 2. this 30 is passed as argument in callback()
+        // 3. again look at function calling, there printResult is passed as the third argument
+        // therefore callback(result) line will move the cursor to printResult() function, where 30 will be passed as a parameter
+        // and therefore 30 will get printed.
+
+        function makeFood(foodDelivered){
+            console.log('Food is being prepared....');
+            console.log('Food is ready....');
+            foodDelivered();
+        }
+
+        function foodDelivered(){
+            console.log('Food is delivering... without time waste');
+            console.log('Food is delivered');
+        }
+
+        // function foodAte(){
+        //     console.log('Food ate.');
+        // }
+
+        makeFood(foodDelivered);
+        // NOTE - nested callback will not work in this type of syntax
+
+
+        function bookMetroTicket(metroTicketDisabled){
+            console.log('Metro ticket booked');
+            console.log('Metro scanner scanned at two stations');
+            metroTicketDisabled();
+        }
+
+        function metroTicketDisabled(){
+            console.log('Metro ticket disabled instantly after being scanned at two stations');
+        }
+
+        bookMetroTicket(metroTicketDisabled);
+
+
+        function giveAssessment(updateLeaderboard){
+            console.log('Gave JavaScript assessment');
+            console.log('Scores generated of every learner after the assessment');
+            updateLeaderboard();
+        }
+
+        function updateLeaderboard(){
+            console.log('Leaderboard instantly updated according to scores received by every learner.');   
+        }
+
+        giveAssessment(updateLeaderboard);
+    </script>
+</body>
+</html>

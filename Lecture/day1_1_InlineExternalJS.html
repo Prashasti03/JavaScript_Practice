@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- We can write script tag in head section also, but we tend to avoid that, since we have to give preference to web page structure and style first, then give preference to functions, otherwise the page will take more time to load -->
+    <!-- Therefore we prefer to write javascript at the end in the body tag, just before closing the body tag -->
+    <script>
+      document.write("I am inline JavaScript from head tag. <br>");
+    </script>
+    <script src="day1_1.js"></script>
+  </head>
+  <body>
+    <h1>Welcome to JavaScript</h1>
+    <!-- Inline JavaScript -->
+    <script>
+      document.write("I am an Inline JavaScript. <br>");
+    </script>
+    <!-- External JS -->
+    <script src="day1_1.js"></script>
+  </body>
+</html>

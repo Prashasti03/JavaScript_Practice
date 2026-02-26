@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let ageA = 20;
+        let ageB = 21;
+        let salA = 10000;
+        let salB = 20000;
+
+        // logical OR operator
+        //              false            true
+        console.log((ageA > ageB) || (salA < salB));   // true
+
+        //              true            false
+        console.log((ageA < ageB) || (salA > salB));   // true
+
+        //              true            true
+        console.log((ageA < ageB) || (salA < salB));   // true
+
+        //              false            false
+        console.log((ageA > ageB) || (salA > salB));   // false
+
+        // logical not operator - reverses the condition
+        let isPass = true;
+        console.log(!isPass);
+        
+
+    </script>
+</body>
+</html>

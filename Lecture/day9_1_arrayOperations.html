@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+<body>
+    <h1>Array Methods</h1>
+    <script>
+        let arr = [1, 2, 3, 4, 5, 6]
+        let a = arr.slice(0, 4)  // no effect on original array
+        console.log(a);
+        
+        console.log(arr);
+
+        // splice changes arrays directly
+        arr.splice(2, 0, 100, 200)   // startval, del/replace, insertval1, inserval2
+        // here 2 -> starting val, 0 -> bcz we don't want to delete anything, 100, 200 -> gets inserted at 2nd position
+
+        // update
+        arr.splice(2, 1, 500)
+        // here 2 -> starting val, 1 -> 1 val to be updated, 500 -> val at 2nd position gets replaced with 500
+        console.log(arr);
+        
+        // delete
+        arr.splice(4, 1);
+        // here 4 -> starting val, 1 -> only 1 element gets deleted
+        console.log(arr);
+        
+        arr.pop()   // removes last element
+        console.log(arr);
+        
+        arr.shift()   // removes 1st element
+        console.log(arr);
+        
+        let index = arr.indexOf(500)
+        console.log(index);   // 1
+        
+        let words = ['hello', 'world', 'welcome', 'to', 'js']
+        let w = words.join(" ")
+        console.log(w);
+        w = words.join(",")
+        console.log(w);
+        w = words.join("-")
+        console.log(w);
+        
+    </script>
+</body>
+</html>

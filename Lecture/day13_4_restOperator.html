@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rest operator</title>
+</head>
+<body>
+    <h1>rest operator</h1>
+    <script>
+        // rest operator is used when we don't know how many arguments/parameters we are going get.
+        // acts as an array, i.e.,passes the parameters to the function in the form of an array
+        function addition(...rest) {
+            let sum = 0;
+            for(let r of rest){
+                sum+= r;
+            }
+            console.log(sum);
+        }
+        addition(10, 20)
+        addition(10, 20, 30)
+        addition(10, 20, 30, 40)
+
+        function greet(message, ...names){
+            console.log(message);
+            console.log(names);
+        }
+
+        greet("Hello", "Alice", "Bob", "Charlie");
+
+        // function greet( ...names, message){   // Error - Uncaught SyntaxError: Rest parameter must be last formal parameter
+        //     console.log(message);      // 
+        //     console.log(names);
+        // }
+
+        // greet("Bye", "Alice", "Bob", "Charlie");
+    </script>
+</body>
+</html>

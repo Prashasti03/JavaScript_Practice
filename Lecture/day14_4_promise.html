@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise</title>
+</head>
+<body>
+    <h1>Promise</h1>
+    <script>
+        // syntax for creating a promise
+        let pro = new Promise((res, rej)=>{   // here res is for resolve and rej is for reject
+            let isValid = true;
+
+            if(isValid){
+                res('data is valid')
+            }else{
+                rej('data is invalid')
+            }
+        })
+
+        // using promise
+        pro.then((r)=>{           // here r is for response and e is for error
+            console.log(r);
+        }).catch((e)=>{
+            console.log(e);
+        }).finally(()=>{                 // finally will compulsory run no matter promise is resolved or rejected
+            console.log('finally');   
+        })
+    </script>
+</body>
+</html>

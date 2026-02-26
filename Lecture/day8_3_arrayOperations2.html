@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Operations</title>
+</head>
+<body>
+    <h1>Array Operations</h1>
+    <script>
+        let marks = [33, 44, 55, 66, 77]
+        console.log(marks);
+        
+        delete marks[2];
+        console.log(marks);
+        
+        marks[2] = 99;
+        console.log(marks);
+        
+        marks.pop();   // removes last element
+        console.log(marks);
+
+        marks.shift();   // removes first element
+        console.log(marks);
+
+        let arr1 = ['a', 'b', 'c'];
+        let arr2 = ['d', 'e', 'f'];
+        let arr3 = ['g', 'h', 'i'];
+
+        let com = arr1.concat(arr2, arr3)
+        console.log(com);
+        
+        let age = [20, 44, 60, 71,56, 100]
+        console.log(age.sort());   // it has a bug, it sorts according to index
+        // 100 comes first bcz index value is 1 which is less than all other values
+
+        // Custom Sorting
+        console.log(age.sort((a, b)=> a-b));   // ascending sorting
+        
+        console.log(age.sort((a, b)=> b-a));   // descending sorting
+
+        age.reverse();
+        console.log(age)
+
+        // slice - returns part of the array
+        let a = age.slice(1, 4);  // 4 is not included in it
+        console.log(a);
+        
+        // splice - adds, removes, replaces array elements
+        age.splice(1, 0, 222, 333)   // insert
+        // here 1 is the starting index, 0 is for delete, but I don't want to delete anything,  therefore I've given 0
+        // 222 and 333 are the values which I want to insert
+        console.log(age);
+        
+        age.splice(1, 2)   // delete
+        // here 1 is the index
+        // and 2 values are to be deleted starting from index 1, i.e., 222 and 333 will get deleted from the array.
+        console.log(age);
+        
+        let f = age.find(num=>num===60)
+        console.log(f);  // 60
+        
+        let users = [
+            {id:1, name: 'a'},
+            {id:2, name: 'b'},
+            {id:3, name: 'c'},
+        ]
+
+        let user = users.find(u=>u.id=3)
+        console.log(user);   // {id: 3, name: 'a'}
+        
+    </script>
+</body>
+</html>

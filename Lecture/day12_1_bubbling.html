@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Bubbling</title>
+</head>
+<body>
+    <h1>Event Bubbling (default) - bottom to top</h1>
+    <div id="parent">
+        <button id="child">Click to see bubbling</button>
+    </div>
+
+    <script>
+        // bubbling is the default setup - it calls child first and then the parents
+        // there are 3 parameters to be called in an addEventListener - 1. event, 2. function, 3. bubbling or capturing - false for bubbling and true for capturing
+        // false i.e. bubbling is the default setup
+        document.getElementById('parent').addEventListener('click', ()=>{
+            alert('parent called')
+        });
+
+        document.getElementById('child').addEventListener('click', ()=>{
+            alert('child called')
+        });
+    </script>
+</body>
+</html>

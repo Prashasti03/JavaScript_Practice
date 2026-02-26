@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+<body>
+    <h1>Arrays</h1>
+    <script>
+        let arr = [];    // create
+        console.log(arr);
+        
+        arr.push(10);
+        arr.push(20);
+        arr.push(30);
+        arr.push(40);
+        arr.push(50);
+
+        console.log(arr);
+        
+        console.log(arr.length);
+        
+        console.log(arr.at(2));   // what is at index 2
+        
+        arr.unshift(5);    // adds element at the start of an array
+        console.log(arr);
+        
+        console.log(arr.includes(20));  // checks if the value is present in array or not
+
+        console.log(typeof arr);
+        
+        console.log(arr.find((num) => num == 20));
+    </script>
+</body>
+</html>

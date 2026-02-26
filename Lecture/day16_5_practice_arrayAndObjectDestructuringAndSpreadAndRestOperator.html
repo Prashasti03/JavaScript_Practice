@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Destructuring</title>
+</head>
+<body>
+    <h1>Array Destructuring</h1>
+
+    <script>
+        var arr = ['red', 'blue', 'green', 'maroon', 'gray', 'black', 'white', 'brown', 'violet', 'purple'];
+        var arr1 = [10, 20, 30]
+
+        // var v1 = arr[0];
+        // var v2 = arr[1];
+        // var v3 = arr[2];
+        // var v4 = arr[3];
+
+        var[v1, v2, v3, v4]=arr
+        document.writeln(`${v1} ${v2} ${v3} ${v4}`,'<br>')
+
+        var[v1, v2,,,, v3, v4]=arr
+        document.writeln(`${v1} ${v2} ${v3} ${v4}`,'<br>')
+
+        // Object Destructuring
+        var stud = {rno:1, name:'Abhay', city:'Pune', age:21};
+        var{rno, name, city, age}=stud;
+        document.writeln(`${rno} ${name} ${city} ${age}`,'<br>')
+
+        // Rest Operator
+        var[v1, v2, ...others]=arr;
+        document.writeln(others,'<br>')
+
+        // spread operator - expands/separates elements
+
+        // var arr=arr1;  // replaces pre-existing elements of arr with arr1 elements
+        // document.writeln(arr)
+
+        var spread = [...arr, ...arr1];
+        document.writeln(spread,'<br>')
+
+        // Add operation for unknown amount of numbers
+
+        // 1 way
+
+        // function addition(...num) {
+        //     let sum = 0;
+        //     for(let n of num){
+        //         sum+=n;
+        //     }
+        //     document.writeln(sum)
+        // }
+
+        // addition(10, 20, 30, 40);
+        // addition(100, 200)
+
+        function addition(...num){
+            var res = num.reduce((total,n)=>total+n,0)
+            document.writeln(res);
+        }
+
+        addition(10, 20, 30, 40);
+        addition(100, 200);
+    </script>
+</body>
+</html>

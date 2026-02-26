@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obj = {
+            name: "itvedant",
+            branch: 'pimpri',
+            time: '5pm',
+            course: 'java'
+        }
+
+        console.log(obj);
+        
+        // for-in loop
+
+        for(let property in obj){
+            console.log(`${property}`);
+        }
+
+        for(let value in obj){
+            console.log(`${obj[value]}`);
+            // console.log(`${obj.value}`);   // we have to use bracket notation only, dot operator does't work
+        }
+
+        for(let o in obj){
+            console.log(`${o} : ${obj[o]}`);
+        }
+    </script>
+</body>
+</html>

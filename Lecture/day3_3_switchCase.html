@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Switch Case</h1>
+    <h2>Menu :</h2>
+    <ul>
+        <li>1. Chai</li>
+        <li>2. Coffee</li>
+        <li>3. Cold Coffee</li>
+    </ul>
+
+    <script>
+        let choice = 2;
+
+        switch(choice){
+            case 1:
+                console.log("You have ordered Chai.");
+                break;
+                
+            case 2:
+                console.log("You have ordered Coffee.");
+                break;
+
+            case 3:
+                console.log("You have ordered Cold Coffee.");
+                break;
+
+            default: 
+                console.log("Invalid Choice");
+                break
+        }
+
+        // 2nd example
+
+        pay = "UPI";
+
+        switch (pay) {
+            case "wallet":
+                console.log("selected1: "+ pay);
+                break;
+            
+            case "UPI":
+                console.log("selected2: "+pay);
+                break;
+            case "credit":
+                console.log("selected3: "+pay);
+                break;
+            default:
+                console.log("Error");
+                break;
+        }
+
+        select = 1.1;
+
+        switch (select) {
+            case 1.1:
+                console.log("selected 1.1");
+                break;
+            case 2.1:
+                console.log("selected 2.1");
+                break;
+            default:
+                console.log("Error");
+                break;
+        }
+
+        select2 = true;
+
+        switch (select2) {
+            case true:
+                console.log("Selected True");
+                break;
+            case false:
+                console.log("Selected False");
+            default:
+                console.log("Error");
+                break;
+        }
+    </script>
+</body>
+</html>

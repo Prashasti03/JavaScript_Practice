@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getElementsByClassName</title>
+</head>
+<body>
+    <p class="para">Lorem ipsum dolor sit amet.</p>
+    <p class="para">Lorem ipsum dolor sit amet.</p>
+    <p class="para">Lorem ipsum dolor sit amet.</p>
+    <p class="para">Lorem ipsum dolor sit amet.</p>
+    <p class="para">Lorem ipsum dolor sit amet.</p>
+
+    <p class="para2">Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+    <p class="para2">Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+    <p class="para2">Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+    <p class="para2">Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+    <p class="para2">Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+
+    <script>
+        let para = document.getElementsByClassName('para')
+        console.log(para);
+        
+        for (let p of para) {
+            p.style.color = 'green';
+        }
+
+        para[0].style.color = 'blue';
+        para[0].style.fontSize = '30px';
+
+        let para2 = document.getElementsByClassName('para2');
+        console.log(para2);
+        
+        for(let i=0; i<para2.length; i++){
+            para2[i].style.color = 'red';
+        }
+
+        // para.forEach(e => e.style.color='pink');
+        // for each doesn't gets applied on document models
+    </script>
+</body>
+</html>

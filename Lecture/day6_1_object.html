@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <h1>Objects</h1>
+    <script>
+        let person = {
+            firstName: "abc",
+            lastName: "xyz",
+            age:20
+        }
+        console.log(person);
+
+        // accessing object data using dot notation
+        // dot notation => objName.keyName
+        console.log(person.firstName);  // abc
+        console.log(person.lastName);   // xyz
+        console.log(person.age);     // 20
+
+        // bracket notation => objName[keyName] -> used for dynamic property access
+        console.log(person["firstName"]);
+        console.log(person["lastName"]);
+        console.log(person["age"]);
+        
+        // modify object
+        person.firstName = "Sakshi";
+        person.lastName= "Sharma";
+        person.age = 21;
+
+        console.log(person);
+
+        person["firstName"] = "Sanika";
+        person["lastName"] = "Verma";
+        person["age"] = 22
+        console.log(person);
+
+        // Adding new properties to object
+        person.email = "sanika@gmail.com"
+        person["mobile_no"] = 9898552900
+
+        console.log(person);
+    </script>
+</body>
+</html>

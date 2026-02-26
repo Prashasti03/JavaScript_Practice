@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getElementsByName</title>
+</head>
+<body>
+    <h1>getElementsByName</h1>
+    <input type="text" name="input" placeholder="Enter your name"><br><br>
+    <button onclick="getName()" id="btn">getname</button>
+
+    <script>
+        //returns nodelist
+        let input = document.getElementsByName('input')[0]
+        function getName(){
+            console.log(input.value);
+        }
+
+        //homework - try this same with addEventListener also
+        let button = document.getElementById('btn')
+        button.addEventListener('click', function(){
+            console.log(input.value);
+        })
+    </script>
+</body>
+</html>

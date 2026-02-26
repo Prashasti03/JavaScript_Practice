@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getAttribute()</title>
+    <style>
+        .divClass{
+            height: 200px;
+            width: 80%;
+            background-color: yellowgreen;
+            padding: 20px;
+        }
+        .newClass{
+            height: 300px;
+            width: 90%;
+            background-color: orange;
+            padding: 20px;
+        }
+        .classP{
+            font-size: 20px;
+        }
+        .newP{
+            font-size: 40px;
+        }
+        .classH1{
+            background-color: aqua;
+        }
+        .newH1{
+            background-color: chartreuse;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="classH1">getAttribute() and setAttribute()</h1>
+    <div class="divClass" id="divId" name="divName" city="divCity">I am from ITVedant</div>
+    <p class="classP">Lorem ipsum dolor sit amet.</p>
+
+    <script>
+        // used to change the look of an element dynamically
+        // getAttribute()
+        let div = document.querySelector('div')
+        console.log(div);
+        
+        let v1 = div.getAttribute('class')
+        console.log(v1);
+        
+        let v2 = div.getAttribute('id')
+        console.log(v2);
+        
+        let v3 = div.getAttribute('city')
+        console.log(v3);
+        
+        // setAttibute()  // e.g. 1
+        div.setAttribute('class', 'newClass')
+        console.log(div);
+
+        // e.g. 2
+        let p = document.querySelector('p')
+        console.log(p);
+        
+        p.setAttribute('class', 'newP')
+
+        // e.g. 3
+        let h1 = document.querySelector('h1');
+        console.log(h1);
+        
+        h1.setAttribute('class', 'newH1')
+        
+    </script>
+</body>
+</html>

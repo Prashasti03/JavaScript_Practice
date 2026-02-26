@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Date and Time</title>
+    <style>
+        button{
+            font-weight: 550;
+            padding: 10px;
+            background-color: rgb(132, 216, 5);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Display Date and Time</h1>
+    <button onclick="displayDate()">Display Date and Time</button>
+    <p id="dateTime"></p>
+
+    <script>
+        function displayDate() {
+            const now = new Date();
+            document.getElementById('dateTime').innerHTML = now;
+        }
+    </script>
+</body>
+</html>

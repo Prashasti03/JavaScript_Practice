@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Slicing Methods</title>
+</head>
+<body>
+    <h1>String Slicing Methods</h1>
+    <script>
+        let str = "itvedant"
+        console.log(str[0]);  // gives value present at specified position
+        console.log(str[4]);
+        console.log(str[10]);  // undefined
+        console.log(str[8]);  // undefined
+
+        let s = str.slice(0, 3)  // 3rd element is excluded
+        console.log(s);  // itv
+        
+        let index = str.indexOf('a')
+        console.log(index);  // 5
+        
+        index = str.indexOf('A')
+        console.log(index);   // -1
+
+        // valueOf - converts objects to primitive values (string, number, boolean, etc.) 
+        let a = new String("Hello")
+        console.log(typeof a);   // object
+        
+        console.log(a.valueOf());   // Hello
+        console.log(typeof a.valueOf());   // string
+        
+        let b = new Number(25)
+        console.log(typeof b);  // object
+        console.log(b.valueOf());   25
+        console.log(typeof b.valueOf());   // number
+        
+        let word = "hello world, world is beautiful";
+        console.log(word.replace('world', 'universe'));  // hello universe, world is beautiful
+
+        console.log(word.replaceAll('world', 'galaxy'));  // hello galaxy, galaxy is beautiful
+
+        console.log(word.startsWith('hello'));  // true
+        console.log(word.endsWith('ful'));   // true
+        
+        console.log(word.substring(0, 10));  // hello worl
+        
+        // split() - converts string into array, based on specidfied condition
+        let text = 'hello india world is beautiful'
+        console.log(text.split(" ")); // ['hello', 'india', 'world', 'is', 'beautiful']
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JS day 1 part 2</h1>
+
+    <script>
+        console.log("hi js");
+        console.log(10);
+        console.log(10+20);
+        console.log(10-5);
+        
+        a=50;
+        console.log(a);
+        
+        user = "shubham";
+        console.log("user");
+        
+        // var, let, const
+
+        var b = 100;   // variable declaration + initialization
+        console.log(b);
+        
+        var c;   //variable declaration
+        c=500;   // variable initialization
+
+        console.log(c);
+        
+        var city = "pune";
+        console.log(city);
+        
+        var city = "mumbai";
+        console.log(city);
+        
+        // redeclaration of a variable is allowed while using var, which is NOT a good thing as multiple people can create and update the same variable and may cause bugs
+
+        // let
+
+        let marks = 45;
+        console.log(marks);
+
+        // let marks = 55;   // gives error, bcz let doesn't allow redeclaration
+        marks = 50;   // but let allows updation (reassigning) of a variable
+        console.log(marks);
+        
+        // const
+        // const a;  // error, const needs to be initilized with declaration, otherwise it gives errors
+        // a = 56;
+        const PI = 3.14;
+        console.log(PI);
+        
+        // PI = 4.55;   // gives error in console bcz const restricts both redeclaration and reassignment
+        // console.log(PI);
+        
+    </script>
+</body>
+</html>

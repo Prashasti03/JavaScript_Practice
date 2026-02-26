@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: yellowgreen;
+        }
+    </style>
+</head>
+<body>
+    <div>Lorem ipsum dolor sit amet consectetur adipisicing.</div>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <p>This is paragraph tag</p>
+
+    <script>
+        // 1. create, 2. add text, 3. choose position where to add
+        let button = document.createElement('button')
+        button.innerHTML='Click Me';
+
+        // append = inside element in last position
+        let div = document.querySelector('div')
+        div.append(button);
+
+        // prepend = inside element in first position
+        let h2 = document.createElement('h2')
+        h2.innerHTML = 'This h2 is generated dynamically';
+        div.prepend(h2);
+
+        // before = before the element
+        let article = document.createElement('article')
+        article.innerHTML = 'I am dynamic article'
+        div.before(article)
+
+        // after = after the element
+        div.after(article)
+
+        h2.after(article)
+
+        // remowe
+        article.remove()
+
+        button.before(article)
+
+        // class list = add a new class (or multiple classes) to an existing element
+        div.classList.add('class1');
+        div.classList.add('class2');
+        div.classList.add('class3');
+        div.classList.add('class4');
+    </script>
+</body>
+</html>

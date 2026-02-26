@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Day 1, 4th part</h1>
+
+    <script>
+        // hoisting - moving variable and function declaration to the top of their scope before the code executes.
+        // hoisting happens with var, but doesn't happen with let or const
+        console.log(a);  // undefined, but allowed
+        var a = 50;
+
+        console.log(b);   // not allowed
+        let b = 70;
+
+        console.log(c);   // not allowed
+        const c = 80;
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Largest Number in an Array</title>
+</head>
+<body>
+    <h1>Largest Number in an Array</h1>
+    <script>
+        let arr = [1, 5, 23, 77, 12, 39];
+        let max = arr[0];
+        for (let num of arr) {
+            if(num>max){
+                max=num;
+            }
+        }
+        console.log(`Largest number in the array is ${max}.`);
+        
+    </script>
+</body>
+</html>

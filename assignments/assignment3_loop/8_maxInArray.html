@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larget Element in an Array</title>
+</head>
+<body>
+    <h1>Find the Largest Element in an Array</h1>
+    <script>
+        let arr1 = [10, 20, 50, 30, 40];
+        let max = arr1[0];
+        let lenOfArr1 = arr1.length
+        for(let i=1; i<=arr1.length; i++){
+            if(arr1[i]>max){
+                max = arr1[i];
+            }
+        }
+        console.log(`Largest element in the array is: ${max}`);
+        
+    </script>
+</body>
+</html>

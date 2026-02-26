@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Functions</title>
+  </head>
+  <body>
+    <h1>Anonymous Functions</h1>
+    <script>
+        // Function without a name. Often used for quick tasks or used in callbacks or we have to add an event listener or passed as arguments to other functions.
+        (function () {
+            console.log("Welcome to ITVEDANT");
+        }) ();
+        // the below function can also be called as first class functions or function expression.
+      let greet = function () {
+        console.log("Hi there!");
+      };
+      greet(); // Output: Hi there!
+
+      //   Write an anonymous function to print your name.
+      let printName = function () {
+        console.log("Ravi Kumar");
+      };
+      printName(); // Output: Ravi Kumar
+    </script>
+  </body>
+</html>

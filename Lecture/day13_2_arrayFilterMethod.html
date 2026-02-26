@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array filter()</title>
+</head>
+<body>
+    <h1>Array filter()</h1>
+    <script>
+        // does not change original array
+        // gives a filtered array according to the logic applied on the original array
+        let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+        let evenNumbers = numbers.filter(num => num%2 == 0);
+        console.log(numbers);
+        console.log(evenNumbers);
+
+        let marks = [40, 35, 50, 60, 73, 89, 92, 77, 44];
+        let jobReadyMarks = marks.filter(mark=>mark>=75);
+        console.log(marks);
+        console.log(jobReadyMarks);
+        
+        let books = [
+            {name:'HTML', price:200},
+            {name:'CSS', price:150},
+            {name:'BootStrap', price:120},
+            {name:'JavaScript', price:180},
+            {name:'Java', price:250},
+        ];
+        let priceGreaterThan200 = books.filter(p=>p.price>=200)
+        console.log(books);
+        console.log(priceGreaterThan200);
+    </script>
+</body>
+</html>

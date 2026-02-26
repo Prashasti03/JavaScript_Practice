@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arrow Functions</title>
+  </head>
+  <body>
+    <h1>Arrow Functions</h1>
+    <script>
+      const square = (num) => {
+        return num * num;
+      };
+      console.log(square(6)); // Output: 36
+
+      // You can skip {} and 'return' for single-line arrow functions
+      const double = (n) => n * 2;
+      console.log(double(8)); // Output: 16
+
+      //   Create an arrow function that multiples 3 numbers.
+      const multiply = (a, b, c) => a * b * c;
+      console.log(multiply(2, 3, 4)); // Output: 24
+    </script>
+  </body>
+</html>

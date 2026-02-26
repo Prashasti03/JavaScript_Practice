@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Built-in Functions</title>
+  </head>
+  <body>
+    <h1>Built-in Functions</h1>
+    <script>
+      // 1. String Functions
+      let name = "Prashasti Dhanorkar";
+      console.log(name.length); // 19
+      console.log(name.toUpperCase()); //PRASHASTI DHANORKAR
+      console.log(name.includes("nor")); // true
+      console.log(name.includes("Nor")); // false
+      console.log(name.slice(3, 12)); // shasti Dh
+
+      // 2. Number Functions
+      let num = "45.67";
+      toInt = parseInt(num);
+      console.log(toInt); // 45
+      console.log(typeof toInt); // number
+
+      toFloat = parseFloat(num);
+      console.log(toFloat); // 45.67
+      console.log(typeof toFloat); // number
+
+      console.log((3.14559).toFixed(2)); // 3.15   // 3.146 -> 3.15
+
+      console.log(isNaN("123")); // false
+      console.log(isNaN("Hello")); // true
+
+      // 3. Array Functions
+      let fruits = ["apple", "banana", "mango"];
+      fruits.push("grapes");
+      console.log(fruits); // ['apple', 'banana', 'mango', 'grapes']
+      console.log(fruits.includes("banana")); // true
+      console.log(fruits.indexOf("mango")); // 2
+      fruits.shift(); // removes first item
+      console.log(fruits); // ['banana', 'mango', 'grapes']
+      fruits.unshift("papaya"); // adds item at the start
+      console.log(fruits); // ['papaya', 'banana', 'mango', 'grapes']
+      fruits2 = fruits.join(); // converts array into string with comma separated values
+      console.log(fruits2); // papaya,banana,mango,grapes
+
+      // 4. Math Functions
+      console.log(Math.round(4.6)); // 5
+      console.log(Math.round(4.5)); // 5
+      console.log(Math.round(4.4)); // 4
+      console.log(Math.floor(4.9)); // 4
+      console.log(Math.ceil(4.1)); // 5
+      console.log(Math.random()); // 0.123 (varies)
+      console.log(Math.max(10, 50, 30)); // 50
+      // console.log(num.toPrecision(3));  // if I want to show only three numbers overall
+      
+
+      //   5. Date Functions
+      let today = new Date();
+      console.log(today.getFullYear()); // 2026
+      console.log(today.getMonth()); // 0 (January because counting starts from 0)
+      console.log(today.getDate()); // 4  Sunday (today's day)
+    </script>
+  </body>
+</html>

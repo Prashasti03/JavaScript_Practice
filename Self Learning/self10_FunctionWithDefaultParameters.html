@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions with Default Parameters</title>
+</head>
+<body>
+    <h1>Functions with Default Parameters</h1>
+    <script>
+        // If user forgets to to pass a value, at that situation we can provide a default value
+        function greet(name = "Guest") {
+            return `Hello ${name}`;
+        }
+        console.log(greet());   // Hello Guest
+        console.log(greet("Ruchi"));   // Hello Ruchi
+    </script>
+</body>
+</html>

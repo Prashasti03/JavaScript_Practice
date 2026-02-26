@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <h1>Objects</h1>
+    <script>
+        var stud = {
+            rollNo:1,
+            name:'Pratham',
+            display:function(){
+                document.write(`${stud.rollNo} ${this.name}`)
+            },
+            course:{
+                c1:'Java',
+                c2:'Python',
+                c3:'DSDA'
+            }
+        }
+        stud.display()
+        document.write(stud.course.c1);
+        document.write(stud.course['c1']);
+    </script>
+</body>
+</html>

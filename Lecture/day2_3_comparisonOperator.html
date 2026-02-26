@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // comparison operator
+        let ageA = 20;
+        let ageB = 21;
+
+        console.log(ageA > ageB);  // f
+        console.log(ageA < ageB);  // t
+
+        console.log(ageA >= ageB);   // f
+        console.log(ageA <= ageB);   // t
+
+        console.log(ageA == ageB);   // f
+        console.log(ageA != ageB);   // t
+        
+        let ageC = 40;
+        let ageD = "40";
+
+        console.log(ageC == ageD);   // t   // doesn't check type
+        console.log(ageC != ageD);   // f
+        
+        console.log(ageC === ageD);   // f   // checks type
+        console.log(ageC !== ageD);   // t
+
+        //  example
+
+        let ajayAge = 21;
+        let vijayAge = 22;
+
+        if (ajayAge > vijayAge) 
+        {
+            console.log("ajay's age is greater");    // F
+        }
+        else
+        {
+            console.log("vijay's age is greater");   // T
+        }
+    </script>
+</body>
+</html>

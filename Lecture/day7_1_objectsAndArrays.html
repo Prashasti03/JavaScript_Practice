@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let person = {
+            id: 1, 
+            name: "Anjali",
+            address: "Pune",
+            // function inside object is known as method
+            greet(){
+                console.log("Good Evening");
+            }
+        }
+
+        console.log(person);
+        console.log(person.name);
+        person.greet()
+
+        let obj ={
+            a: 'a',
+            b: 'b',
+            c: function(){
+                console.log("Good Morning");
+            }
+        }
+
+        console.log(obj);
+        obj.c();
+        
+        // object nesting - object inside object
+        let student = {
+            rollno: 101,
+            name: "Sahil",
+            address: {
+                branch: "Pimpri",
+                city: "Pune",
+                pincode: 411027
+            }
+        }
+
+        console.log(student);
+        console.log(student.rollno);
+        console.log(student.address);
+        console.log(student.address.branch);   // accessing nested object elements
+        console.log(student.address.city);
+
+        // array
+        let fruits = ['apple', 'banana', 'mango', 'guava'];
+        console.log(fruits);
+        console.log(fruits[0]);
+        console.log(fruits[2]);
+        console.log(fruits.at(-1));
+        console.log(fruits.at(-4));
+        console.log(fruits.at(-2));
+        
+        let marks = [55, 66, 77, 88, 99];
+        console.log(marks);
+        
+    </script>
+</body>
+</html>

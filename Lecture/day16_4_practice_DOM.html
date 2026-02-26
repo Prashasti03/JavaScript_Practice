@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <h1>DOM</h1>
+    <h1 id="abc" style="color: red;">Hello World...</h1>
+    Enter Password: <input type="text" placeholder="Enter Password" id="password">
+    <button onclick="getans()" id="btn">Click Me</button>   <!--Here onclick is an event, to be specific, it is a mouse event-->
+    <script>
+        // 4 types of manipulation - 1. HTML, 2. CSS, 3. Value, 4. Attribute
+        // HTML manipulation - retrieve and manipulate element
+        function getans() {
+            var x = document.getElementById('abc');
+            // document.write(x);
+            // document.writeln(x.innerHTML);
+            // x.innerHTML='Hello PS217';
+
+            // CSS manipulation
+            // document.writeln(x.style.color);
+            // x.style.color='green';
+
+            // value manipulation
+            var y = document.getElementById('password');
+            // document.writeln(y.value)
+            // y.value = 'PS217';
+
+            // attribute manipulation
+            // y.getAttribute(type)
+            // document.writeln(y.getAttribute('type'))
+            // y.setAttribute('type','password')
+
+
+            // function to show and hide password
+            a = y.getAttribute('type')
+            z = document.getElementById('btn')
+            z.innerHTML = 'Show Password';
+
+            if(a==='text'){
+                y.setAttribute('type', 'password')
+                z.innerHTML = 'Show Password'
+            }else{
+                y.setAttribute('type', 'text')
+                z.innerHTML = 'Hide Password'
+            }
+        }
+    </script>
+</body>
+</html>

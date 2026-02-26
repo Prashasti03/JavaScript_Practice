@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>preventDefault()</title>
+</head>
+<body>
+    <a href="https://www.itvedant.com/" id="link">ITVedant</a>
+
+    <script>
+        // preventDefault() - prevents default function, in this case, function of an anchor tag is to redirect, which we are preventing and instead displaying an alert dialog box.
+        document.getElementById('link').addEventListener('click',(e)=>{
+            e.preventDefault();
+            alert('default function is removed')
+        })
+    </script>
+</body>
+</html>

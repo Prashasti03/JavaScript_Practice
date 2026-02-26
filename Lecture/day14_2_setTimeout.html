@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setTimeout() - Used for asynchronous functions</title>
+</head>
+<body>
+    <h1>setTimeout() - Used for asynchronous functions bcz it changes the flow of program</h1>
+    <h1>setInterval() - executes a particular function repeatedly at a particular set time interval, until stop command given</h1>
+    <button onclick="stop()">Stop</button><br><br>
+    <button onclick="stop1()">Stop1</button>
+    <script>
+        // executes code inside setTimeout after the specified time, in this case 1000 milliseconds
+        // till then rest of the code, even the code below it gets executed. 
+        // In this case both the console logs gets written below the setTimeout function gets executed before printing hello
+        let b = setTimeout(()=>{
+            console.log('hello');
+        },1000);  // here 1000 is 1000 milliseconds, which is 1 second
+
+        function stop1(){  // click the button before hello gets printed, to see clearTimeout work, if clicked before hello gets printed, then hello will never get printed
+            clearTimeout(b);
+        }
+
+        console.log('this is second last line');
+        console.log('this is last line');
+
+        // continuously executes the same code after specified period of time
+        let a = setInterval(()=>{
+            console.log('this is setInterval');
+        },2000);
+
+        function stop(){
+            clearInterval(a);
+        }
+    </script>
+</body>
+</html>

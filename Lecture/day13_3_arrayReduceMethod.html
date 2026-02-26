@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array reduce() method</title>
+</head>
+<body>
+    <h1>Array reduce() method</h1>
+    <script>
+        // reduce() - returns a single value after performing some operations on an array
+        // such as sum (of all array elements), average, min, max, etc.
+        let arr = [1, 2, 3, 4, 5];
+        let sum = arr.reduce((pre,curr)=>pre+curr);
+        console.log(arr);
+        console.log(sum);
+        
+        let marks = [40, 50, 30, 55, 72, 54, 88];
+        let max = marks.reduce((pre,curr)=>curr>pre?curr:pre);
+        console.log(marks);
+        console.log(max);
+
+        let min = marks.reduce((pre, curr)=>curr<pre ? curr : pre);
+        console.log(min);
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Methods</title>
+</head>
+<body>
+    <h1>String Methods</h1>
+    <script>
+        let str = 'hello world';
+        console.log(str.length);
+        
+        console.log(str.charAt(6));
+        
+        console.log(str.toUpperCase());
+        
+        console.log(str.toLowerCase());
+        
+        console.log(str.includes("h")); // true // case sensitive
+        console.log(str.includes("H"));  // false
+        
+        let char = "*";
+        for(let i = 0; i<str.length; i++){
+            console.log(char.repeat(str.length));  // prints * 11 times
+        }  // may be used to convert password
+
+        console.log(char.repeat(5));   // prints * 5 times
+        
+    </script>
+</body>
+</html>

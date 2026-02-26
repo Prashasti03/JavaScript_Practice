@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fetch() and Promises</title>
+</head>
+<body>
+    <h1>fetch() and Promises</h1>
+    <script>
+        let data = fetch('https://jsonplaceholder.typicode.com/posts');  // fetch() is used to fetch the API url
+        // promises use .then() and .catch() functions
+        // .then - executed when response is successful
+        // .catch - executed when there is some error
+        // promise is the output of fetch(), i.e. fetch() returns promise
+
+        data.then((response)=>{
+            response.json().then((r)=>{    // here .json is used bcz the data was not shown in a good understandable format
+                console.log(r);     // .json also returns promise, therefore we have to use .then() and .catch() with it
+            }).catch((e)=>{
+                console.log(e);
+            })
+        }).catch((error)=>{
+            console.log(error);
+        })
+    </script>
+</body>
+</html>

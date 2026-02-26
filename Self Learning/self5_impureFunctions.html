@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impure Functions</title>
+</head>
+<body>
+    <h1>Impure Functions</h1>
+    <script>
+        // Output can change for the same input due to some external factors.
+        // i.e., if the external factors changes, it will affect the internal function also
+        let increment = 2500;
+        function income(salary){
+            console.log(salary*2 + increment);
+        }
+        income(20000)   // 42500
+        // here if I change the value of increment, the output for the same input, i.e., 20000 will also change, therefore this is an example of impure function
+    </script>
+</body>
+</html>

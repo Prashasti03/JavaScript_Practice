@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Counter</title>
+</head>
+<body>
+    <h1>Text Counter</h1>
+    <textarea name="text" id="text" onkeyup="countChars()"></textarea>
+    <p id="count">Character: 0</p>
+
+    <script>
+        function countChars(){
+            let text = document.getElementById('text').value;
+            console.log(text);
+            
+            document.getElementById('count').innerHTML = "Character: "+text.length;
+        }
+    </script>
+</body>
+</html>

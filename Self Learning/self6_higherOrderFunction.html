@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher Order Function</title>
+</head>
+<body>
+    <h1>Higher Order Function</h1>
+    <script>
+        // higher order function is a function that takes functions as arguments, or returns a functions, or both.
+        function repeat(action, times){
+            for (let i = 1; i <= times; i++){
+                action();  
+            }
+        }
+        // A simple function to be passed as an argument
+        function sayHello(){
+            console.log("Hello");
+        }
+        // Using the higher order function
+        repeat(sayHello, 3)   // printed Hello 3 times
+    </script>
+</body>
+</html>

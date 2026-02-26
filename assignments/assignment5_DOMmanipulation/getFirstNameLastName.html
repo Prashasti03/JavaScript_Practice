@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get First Name And Last Name</title>
+    <style>
+        .container{
+            background-color: rgb(207, 230, 237);
+            padding: 30px;
+            width: 220px;
+            margin-left: 60px;
+        }
+        label{
+            font-weight: 550;
+            font-size: 18px;
+        }
+        input{
+            margin-top: 5px;
+            height: 23px;
+        }
+        button{
+            font-weight: 550;
+            padding: 10px;
+            background-color: cornflowerblue;
+            color: white;
+            border: none;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Get First Name And Last Name</h1>
+    <div class="container">
+        <form action="">
+        <label for="fname">First Name</label><br>
+        <input type="text" required id="fname"><br><br>
+
+        <label for="lname">Last Name</label><br>
+        <input type="text" required id="lname"><br><br>
+
+        <button type="button" onclick="getFnameLname()" id="btn">Get First Name And Last Name</button>
+    </form>
+    </div>
+
+    <script>
+        function getFnameLname() {
+            let firstName = document.getElementById('fname').value;
+            let lastName = document.getElementById('lname').value;
+            console.log(`First Name: ${firstName}`);
+            console.log(`Last Name: ${lastName}`);   
+        }
+    </script>
+</body>
+</html>

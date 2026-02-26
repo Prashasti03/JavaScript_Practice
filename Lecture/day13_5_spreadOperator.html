@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spread operator</title>
+</head>
+<body>
+    <h1>spread operator</h1>
+    <script>
+        let numbers = [1, 2, 3, 4, 5];
+        let[a, b, c, d, e] = numbers;
+        console.log(a);
+        console.log(b);
+        console.log(c);
+        console.log(d);
+        console.log(e);
+
+        let a1 = [1, 2, 3];
+        let b1 = [4, 5, 6];
+
+        let combine = [a1,b1];
+        console.log(combine);
+        
+        let combineArr = [...a1, ...b1];
+        console.log(combineArr);
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eventDelegation()</title>
+</head>
+<body>
+    <h1>eventDelegation()</h1>    
+    <ul id="parent">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <script>
+        // eventDelegation is used when there are multiple child elements and same operation is to beapplied on all the child elements, which is redundant work
+        // to reduce that work, we target the parent element and apply the function/operation through it
+        document.getElementById('parent').addEventListener('click',(e)=>{
+            if(e.target.tagName === 'LI'){   // li should be CAPITAL only
+                alert('clicked');
+            }
+        })
+        // here we applied click function on every li tag using it's parent element i.e., ul tag
+        // otherwise we would have to create 3 functions performing the same operation for 3 different li tags
+    </script>
+</body>
+</html>

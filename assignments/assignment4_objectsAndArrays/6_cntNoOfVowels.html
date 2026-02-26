@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count the number of Vowels</title>
+</head>
+<body>
+    <h1>Count the number of Vowels</h1>
+    <script>
+        let arr = [ 'e', 'd', 'A', 'i', 'j', 'o', 'E']
+        let cnt = 0;
+        for (let element of arr) {
+            if(element === 'a' || element === 'A' || element === 'e' || element === 'E' || element === 'i' || element === 'I' || element === 'o' || element === 'O' || element === 'u' || element === 'U'){
+                cnt++;
+            }
+        }
+        console.log(`There are ${cnt} vowels present in the array.`);
+        
+    </script>
+</body>
+</html>

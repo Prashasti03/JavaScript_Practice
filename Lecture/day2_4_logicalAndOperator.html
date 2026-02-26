@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //  logical operator - used when multiple conditions are there to check
+        let ageA = 20;
+        let ageB = 21;
+        let salA = 10000;
+        let salB = 20000;
+
+        console.log(ageA > ageB);  // f
+        console.log(salA > salB);  // f
+        
+        // logical AND operator - to check the above condition together
+
+        //              false            false
+        console.log((ageA > ageB) && (salA > salB));   // false
+        
+        //              true            false
+        console.log((ageA < ageB) && (salA > salB));   // false
+
+        //              false            true
+        console.log((ageA > ageB) && (salA < salB));   // false
+
+        //              true            true
+        console.log((ageA < ageB) && (salA < salB));   // true
+
+        //  example
+
+        let ajayAge = 21;
+        let vijayAge = 22;
+        let jayAge = 23;
+
+        if ((ajayAge > vijayAge) && (ajayAge > jayAge))
+        {
+            console.log("ajay's age is greater");    // F
+        }
+        else if((vijayAge > ajayAge) && (vijayAge > jayAge))
+        {
+            console.log("vijay's age is greater");   // F
+        }
+        else
+        {
+            console.log("jay's age is greater");   // T
+            
+        }
+    </script>
+</body>
+</html>

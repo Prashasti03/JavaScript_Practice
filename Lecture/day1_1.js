@@ -1,0 +1,1 @@
+document.writeln("I come from an external JS file.")

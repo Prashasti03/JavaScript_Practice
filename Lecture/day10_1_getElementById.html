@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getElementById</title>
+</head>
+<body>
+    <h1 id="h1">getElementById</h1>
+    <p id="p1">Hello this is getElementById example</p>
+
+    <script>
+        console.log(document);
+        console.log(document.body);
+        
+        let h1 = document.getElementById('h1');
+        console.log(h1);
+        
+        h1.style.color = 'green';
+        h1.style.fontSize = '50px';
+        h1.style.fontStyle = 'underline';
+
+        let p1 = document.getElementById('p1');
+        p1.style.backgroundColor = 'pink';
+        p1.style.color = 'darkblue'
+        p1.style.fontWeight = 'bold'
+    </script>
+</body>
+</html>

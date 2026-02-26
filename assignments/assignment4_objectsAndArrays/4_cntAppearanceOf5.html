@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count the number of appearance of 5 in an array</title>
+</head>
+<body>
+    <h1>Count the number of appearance of 5 in an array</h1>
+    <script>
+        let arr = [5, 1, 2, 5, 3, 4, 5]
+        let cnt = 0;
+        for(let i =0; i<arr.length; i++){
+            if(arr[i] === 5){
+                cnt+=1
+            }
+        }
+        console.log(`5 appeared ${cnt} times in the array.`);
+        
+    </script>
+</body>
+</html>

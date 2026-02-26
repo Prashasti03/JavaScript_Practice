@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>onclick</title>
+  </head>
+  <body>
+    <h1>onclick</h1>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <button onclick="changeColor()">ColorChangeOfP</button><br /><br />
+
+    <button id="btn2" onclick="msg()">Click to see alert msg</button>
+
+    <h1 class="text">ABCDEFGHIJKLMNOPQRSTUVWXYZ</h1>
+    <button onclick="changeText()">ChangeText</button>
+
+    <h2 class="in">0</h2>
+    <button onclick="increment()">Increase</button> <br /><br />
+
+    <div class="box"></div>
+    <button onclick="toggle()">Show / Hide</button>
+
+    <script>
+      let p = document.querySelector("p");
+
+      function changeColor() {
+        p.style.color = "red";
+        p.style.border = "2px solid black";
+        p.style.padding = "10px";
+        p.style.fontSize = "30px";
+      }
+
+      let btn = querySelector("#btn2");
+
+      function msg() {
+        alert("Button is clicked");
+      }
+
+      function changeText() {
+        document.querySelector(".text").innerText = "ITVedant";
+        document.querySelector(".text").innerHTML = "<i>Sudarshan</i>";
+        document.querySelector(".text").textContent = "ITVedant";
+      }
+
+      let a = 0;
+      console.log(a);
+      function increment() {
+        console.log(a);
+        a++;
+        console.log(a);
+        document.querySelector(".in").innerText = a;
+      }
+
+      function toggle() {
+        let box = document.querySelector(".box");
+        if (box.style.visibility == "visible") {
+          box.style.visibility = "hidden";
+        } else {
+          box.style.visibility = "visible";
+        }
+      }
+    </script>
+  </body>
+</html>

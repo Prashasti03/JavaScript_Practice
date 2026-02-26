@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>querySelector</title>
+</head>
+<body>
+    <!-- latest one -->
+    <h1>querySelector</h1>
+    <p class="newPara" id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, odio.</p>
+
+    <ul>
+        <ol>one</ol>
+        <ol>two</ol>
+        <ol>three</ol>
+        <ol>four</ol>
+    </ul>
+
+    <script>
+        // any tag selector will work with querySelector
+        let p = document.querySelector('.newPara');
+        // p = document.querySelector('#para');
+        // p = document.querySelector('p');
+        p.style.color = 'brown'
+        console.log(p);
+
+        // querySelectorAll returns nodeList
+
+        let ol = document.querySelectorAll('ol')
+        console.log(ol);
+        
+        for(let o of ol){
+            o.style.color = 'green';
+        }
+
+        for(let i=0; i<ol.length; i++){
+            ol[i].style.color = 'blue';
+        }
+
+        ol.forEach(o=>o.style.color='red')
+    </script>
+</body>
+</html>

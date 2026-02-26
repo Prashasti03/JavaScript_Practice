@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let employee = {
+        id: 111,
+        dept: "IT",
+        address: {
+          city: "Pune",
+          pincode: 411027
+        },
+        emp: [
+            {name: 'Sayali', salary: 20000},
+            {name: 'Shubham', salary: 40000},
+            {name: 'Harsh', salary: 10000},
+        ]
+      };
+      console.log(employee);
+      console.log(employee.id);
+      console.log(employee.address);
+      console.log(employee.address.city);
+      console.log(employee.emp);
+      console.log(employee.emp[0]);
+      console.log(employee.emp[0].name);
+      console.log(employee.emp[1]);
+      console.log(employee.emp[1].salary);
+
+      // CRUD oprations - create, read, update, delete
+      
+      // modifying/updating existing value
+      employee.emp[2].name = "Soham"
+      console.log(employee);
+      
+    // adding new property to the employee object
+    employee.email = "email@gmail.com"
+    console.log(employee);
+    
+    // delete property
+    delete employee.email;
+    console.log(employee);
+    
+    // short hand properties - if the name of the variable and the name of the key is exactly same, then we can use them directly, like we did in book2 example
+    let price = 200;
+    let quantity = 5;
+
+    let book = {
+        price: price,
+        quantity: quantity
+    }
+    console.log(book);
+    
+    let book2 = {
+        price,
+        quantity
+    }
+    console.log(book2);
+    </script>
+  </body>
+</html>

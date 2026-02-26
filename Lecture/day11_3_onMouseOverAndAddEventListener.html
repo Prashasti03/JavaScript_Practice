@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="btn1">Click Me</button>
+    <div class="div">This is div</div>
+    <button class="special">Special Button</button>
+
+    <script>
+        let a = 0;
+
+        let btn1 = document.querySelector('.btn1')
+        btn1.onclick = () => {
+            console.log('button is clicked');
+            a++;
+            console.log(a);
+        }
+
+        let div = document.querySelector('div')
+        div.onmouseover = (event) => {
+            console.log('inside div');
+            console.log(event);
+            console.log(event.type);
+            console.log(event.target);
+            console.log(event.clientX, event.clientY);
+        }
+
+        let special = document.querySelector('.special')
+
+        special.addEventListener('click',()=>{
+            console.log('button 1 called');
+        })
+
+        special.addEventListener('click',()=>{
+            console.log('button 2 called');
+        })
+
+        special.addEventListener('click',()=>{
+            console.log('button 3 called');
+        })
+    </script>
+</body>
+</html>

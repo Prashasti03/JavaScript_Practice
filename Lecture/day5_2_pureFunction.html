@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Function</title>
+</head>
+<body>
+    <h1>Pure Function</h1>
+    <script>
+        // pure function - for every input, the output is same.
+        function pure(age) {
+            console.log("age: ", age);
+            console.log("I am a pure function");
+        }
+        pure(10)
+        pure(23)
+
+        function findPrice(jeans) {
+            console.log("no of jeans: "+ jeans);
+            console.log("Price: "+ (jeans*500));
+        }
+
+        findPrice(3)
+        findPrice(2)
+        findPrice(1)
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function With Parameters</title>
+</head>
+<body>
+    <h1>Function with Parameters</h1>
+    <script>
+        function demo(name){
+            console.log("Welcome "+ name);
+            console.log("Your demo will start soon");
+        }
+
+        demo("Sachin")
+        demo("Raghav")
+
+        function add(a,b) {
+            console.log("total: ", a+b);
+        }
+
+        add(5, 6)
+        add(67, 88)
+
+        let sub1 = 50;
+        let sub2 = 56;
+        let sub3 = 78;
+        let sub4 = 49;
+        let sub5 = 68;
+        let totalMarks = 500
+        let percent = (sub1+sub2+sub3+sub4+sub5)/totalMarks*100;
+        console.log(percent);
+
+        function calculatePercentage(sub1,sub2,sub3,sub4,sub5,name) {
+            let totalMarks = 500;
+            let percent = (sub1+sub2+sub3+sub4+sub5)/totalMarks*100;
+            
+            console.log("name: ",name);
+            console.log("Percentage: ",percent);
+
+            if(percent>40){
+                console.log("Pass");
+            }
+            else{
+                console.log("Fail");
+            }
+        }
+
+        calculatePercentage(77, 58, 98, 46, 73,"Rahul")
+        calculatePercentage(88, 89, 97, 94, 95, "Anjali")
+        calculatePercentage(34, 35, 23, 12, 33, "Subhash")
+        
+    </script>
+</body>
+</html>

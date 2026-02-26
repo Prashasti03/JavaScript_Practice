@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obj = {
+        user: 'abc',
+        password: 'abc@123'
+    }
+
+    console.log(Object.keys(obj));
+    console.log(Object.values(obj));
+    console.log(Object.entries(obj));
+    
+    //this keyword - used to define the current object's properties
+    let student = {
+        name: "sayali",
+        course: "java",
+        greet(){
+            console.log(`Welcome ${this.name}`);
+        }
+    }
+    student.greet()
+
+    // 2 ways of creating JavaScript objects, 1. using new keyword/ using contructor function/class
+    // creating objects using 'new' keyword and constructor function or class (it's 1st letter is Capital)
+    function Person(name, age, address){
+        this.name = name;
+        this.age = age;
+        this.address = address;
+    }
+
+    let person1 = new Person('sayali', 20, 'pune')
+    console.log(person1);
+    console.log(person1.name);
+    
+    </script>
+</body>
+</html>
